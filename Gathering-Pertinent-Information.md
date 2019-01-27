@@ -31,7 +31,9 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 * wikipedia.org
 * Triplepundit.com
 * ## All Components and Sub components
-*  Microcontroller: Arduino Mega 2560
+*  Microcontroller: Arduino Mega 2560 
+
+    ![smndjn](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
 *  Motor Driving IC L239D 
 *  DC Motor
 *  IR Sensor 
