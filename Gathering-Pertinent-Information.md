@@ -38,18 +38,50 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 *  DC Motor
 *  IR Sensor 
 *  Ultrasonic Sensor
+
+  ![hbvv](https://www.makerlab-electronics.com/my_uploads/2016/05/ultrasonic-sensor-HCSR04-1-768x723.jpg)
 *  LCD 20X4 Module 
 *  Bearing
 *  Collecting Mechanism 
 *  Chain 
 *  Carrying Belt 
+
+ ![jbkgy](https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-500x500.jpg)
 *  Water Wheel 
 *  Battery
 *  Nut and Bolt 
 *  Connecting Link 
 *  Shaft
-*  Motor
 *  Gear 
 *  Sprocket 
 *  Base Frame 
 *  Hollow Pipe
+
+      <table>
+         <tr>
+            <th>Components or Parts used</th>
+            <th>         Mechanism/working Principle Identified</th>
+            <th>Links</th>
+         </tr>
+         <tr>
+            <td>Arduino Mega 2560 </td>
+            <td>The Arduino Mega is a microcontroller board based on the ATmega1280 (datasheet). It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with an AC-to-DC adapter or battery to get started.</td>
+            <td>www.digikey.in</td>
+         </tr>
+         <tr>
+            <td> Motor Driving IC L239D </td>
+            <td>L293D is a typical Motor driver or Motor Driver IC which allows DC motor to drive on either direction,it can drive small and quiet big motors as well, check the Voltage Specification at the end of this page for more info.It works on the concept of H-bridge</td>
+            <td>www.rakeshmondal.info<td/>
+         </tr>
+         <tr>
+         <td>IC Sensor</td>
+         <td>An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.It can be used to detect obstacles and it is one of the common applications in real time</td>
+         <td>www.elprocus.com</td>
+         </tr>
+         <tr>
+         <td>Ultrasonic sensor</td>
+         <td>Ultrasonic Sensors measure the distance to the target by measuring the time between the emission and reception.It uses a single ultrasonic element for both emission and reception.This enables miniaturization of the sensor head.</td>
+         <td>www.keyence.com</td>
+         </tr>
+
+      </table>
