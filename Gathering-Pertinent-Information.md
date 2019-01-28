@@ -4,6 +4,7 @@ Cleanliness is vital and intuitive when it comes to public places because huge n
 
 ![jefjh](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWT2tipn91lLL_ZFj7WIs_IKunLppYxWOExALP68SlIdguGsIMKw)
 ![,dfn](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5G64qzxQAIonhYuVqAbTDhjV06LC1XeB-VA20kVhvxJHJFYKTZg)
+
 Beach cleaners are machines that remove unwanted materials from beaches and make them comfortable and visually pleasing for beach-goers.Beach cleaners come in all shapes and sizes. The most popular kinds are tractor-towed and powered by a tractor's hydraulic PTO shaft. Smaller walk-behind models are also manufactured for private beaches and sandy areas.
 
 * ## Existing Solutions
