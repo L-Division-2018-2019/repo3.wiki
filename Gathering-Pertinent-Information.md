@@ -14,19 +14,15 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 1.   ___Solarino Sand Beach Cleaner Robot___ is a particular combination between our powerful tracked mobile robot XBOT and one of its working units; it is the first ecofriendly, remote-controlled beach cleaning machine able to move both on wet and dry sandy terrain and to remove rubbish and other foreign matter. Totally electrically driven, powered by full isolated GEL batteries and also by solar energy, silent, accurate and robust.
 
 ![jsbfl](https://www.robotshop.com/media/files/images2/solarino-sand-beach-robotic-cleaner-descimage.jpg)
-          
-                          Fig.3:Solarino Sand Beach Cleaner
 
 2.   _**RF Controlled Garbage Cleaners**_ is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
 ![kdfaegb](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle-sm.jpg)
  
-                         Fig.4:RF controlled machine
+                Fig.4:RF controlled machine
 
 3.  ___JuLong aquatic weed harvester___ is used to clean the aquatic weed, water hyacinth, reed, floating garbage etc. The harvester is of one engine, propelled by two paddle wheels with hydraulic system. The collecting cabin will be adjusted according to the collecting depth. Front collecting cabin, middle collecting cabin and rear collecting cabin are all made by stainless steel conveyor belt. All the gathering, collecting, draining and discharge work are fully automatic. The efficiency is very high, which is tens times of man power.
 
 ![c dn](http://www.dredger.com.cn/cms/public/uploads/image/20181031/1540948610522861.jpg)
-
-                            Fig.5:JuLong aquatic weed harvester
 * ##  Referred Web pages for DIY Projects on beach cleaning robot
 * www.pololu.com
 * www.elprocus.com
@@ -34,25 +30,23 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 * www.dredger.com.cn
 * https://youtu.be/l75gbtXfUQk
 * www.researchgate.net
-* www.Beachcleaner.com
-* www.skyfilabs.com
-* www.Alibaba.com
-* www.wikipedia.org
-* www.Triplepundit.com
+* Beachcleaner.com
+* skyfilabs.com
+* Alibaba.com
+* wikipedia.org
+* Triplepundit.com
 * ## All Components and Sub components
 *  Microcontroller: Arduino Mega 2560 
 
     ![smndjn](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
 
-                  Fig.6:Aurdino mega2560 
+          Fig.1:AUrdino mega2560 
 *  Motor Driving IC L239D 
 *  DC Motor
 *  IR Sensor 
 *  Ultrasonic Sensor
 
   ![hbvv](https://www.makerlab-electronics.com/my_uploads/2016/05/ultrasonic-sensor-HCSR04-1-768x723.jpg)
-
-                    Fig.7:Ultrasonic Sensor     
 *  LCD 20X4 Module 
 *  Bearing
 *  Collecting Mechanism 
@@ -60,8 +54,6 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 *  Carrying Belt 
 
  ![jbkgy](https://5.imimg.com/data5/FN/KA/MY-4139755/conveyor-belt-500x500.jpg)
-
-                     Fig.8:Carrying Belt
 *  Water Wheel 
 *  Battery
 *  Nut and Bolt 
