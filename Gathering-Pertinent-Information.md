@@ -2,8 +2,10 @@
 * ## INTRODUCTION
 Cleanliness is vital and intuitive when it comes to public places because huge number of people use beaches and parks for recreational purpose every day.Ocean trash affects the health of wildlife, people and local economies. Our oceans are in pretty bad shape these days,as are the plants and animals that call them home. Trash in the water and on the shore can be mistaken as food by wildlife, or entangle animals with lethal consequences. Plastic also attracts and concentrates other pollutants from surrounding seawater, posing a contamination risk to those species that then eat it. Scientists are studying the impacts of that contamination on fish and shellfish and as well as the possible impact it may have on human health as well.
 
-![jefjh](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWT2tipn91lLL_ZFj7WIs_IKunLppYxWOExALP68SlIdguGsIMKw)
-![,dfn](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5G64qzxQAIonhYuVqAbTDhjV06LC1XeB-VA20kVhvxJHJFYKTZg)
+![jefjh](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWT2tipn91lLL_ZFj7WIs_IKunLppYxWOExALP68SlIdguGsIMKw)                         ![,dfn](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5G64qzxQAIonhYuVqAbTDhjV06LC1XeB-VA20kVhvxJHJFYKTZg)
+
+         Fig.1:cleaniness                     Fig.2:garbage 
+ 
 
 Beach cleaners are machines that remove unwanted materials from beaches and make them comfortable and visually pleasing for beach-goers.Beach cleaners come in all shapes and sizes. The most popular kinds are tractor-towed and powered by a tractor's hydraulic PTO shaft. Smaller walk-behind models are also manufactured for private beaches and sandy areas.
 
@@ -17,6 +19,7 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 ![kdfaegb](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle-sm.jpg) 
 
 3.  ___JuLong aquatic weed harvester___ is used to clean the aquatic weed, water hyacinth, reed, floating garbage etc. The harvester is of one engine, propelled by two paddle wheels with hydraulic system. The collecting cabin will be adjusted according to the collecting depth. Front collecting cabin, middle collecting cabin and rear collecting cabin are all made by stainless steel conveyor belt. All the gathering, collecting, draining and discharge work are fully automatic. The efficiency is very high, which is tens times of man power.
+
 ![c dn](http://www.dredger.com.cn/cms/public/uploads/image/20181031/1540948610522861.jpg)
 * ##  Referred Web pages for DIY Projects on beach cleaning robot
 * www.pololu.com
@@ -34,6 +37,7 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 *  Microcontroller: Arduino Mega 2560 
 
     ![smndjn](https://images-na.ssl-images-amazon.com/images/I/51Zn%2B1GpmnL.jpg)
+          Fig.1:AUrdino mega2560 [1]
 *  Motor Driving IC L239D 
 *  DC Motor
 *  IR Sensor 
