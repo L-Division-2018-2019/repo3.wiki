@@ -51,9 +51,10 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 *  IR Sensor 
 *  Ultrasonic Sensor
 
-  ![hbvv](https://www.makerlab-electronics.com/my_uploads/2016/05/ultrasonic-sensor-HCSR04-1-768x723.jpg)
+   ![gh](https://static.generation-robots.com/2653-large_default/hc-sr04-sonar-sensor.jpg)
 
-                          Fig.7:Ultrasonic Sensor
+
+                             Fig.7:Ultrasonic Sensor
 *  LCD 20X4 Module 
 *  Bearing
 *  Collecting Mechanism 
