@@ -18,27 +18,28 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
                               Fig.3:Solarino Sand Beach Cleaner Robot
 
 2.   _**RF Controlled Garbage Cleaners**_ is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
-![kdfaegb](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle-sm.jpg)
- 
-                Fig.4:RF controlled machine
+              
+![adbfuisl](http://www.beachcleaner.com/uploads/5/8/9/9/5899959/giphy-2_orig.gif)   
+
+                             Fig.4:RF controlled machine
 
 3.  ___JuLong aquatic weed harvester___ is used to clean the aquatic weed, water hyacinth, reed, floating garbage etc. The harvester is of one engine, propelled by two paddle wheels with hydraulic system. The collecting cabin will be adjusted according to the collecting depth. Front collecting cabin, middle collecting cabin and rear collecting cabin are all made by stainless steel conveyor belt. All the gathering, collecting, draining and discharge work are fully automatic. The efficiency is very high, which is tens times of man power.
 
-![c dn](http://www.dredger.com.cn/cms/public/uploads/image/20181031/1540948610522861.jpg)
+![sdfgn](http://www.dredger.com.cn.img.800cdn.com/cms/public/uploads/image/20181031/1540948610522861.jpg)
 
                            Fig.5:JuLong aquatic weed harvester
 * ##  Referred Web pages for DIY Projects on beach cleaning robot
 * www.pololu.com
-* www.elprocus.com
-* www.sistemaolimpo.org
-* www.dredger.com.cn
+* https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+* http://www.sistemaolimpo.org/midias/uploads/d7abd08b1e341fcd029c5ca0e3ca2218.pdfwww.sistemaolimpo.org
+* > http://www.dredger.com.cn/product/32.html
 * https://youtu.be/l75gbtXfUQk
-* www.researchgate.net
-* www.Beachcleaner.com
-* www.skyfilabs.com
-* www.Alibaba.com
-* www.wikipedia.org
-* www.Triplepundit.com
+* https://www.researchgate.net/publication/277016928_In-water_surface_cleaning_robot_concept_locomotion_and_stability
+* http://www.beachcleaner.com/beach-cleaner-methods.html
+* https://www.skyfilabs.com/project-ideas/water-cleaning-boat
+* > https://www.alibaba.com/product-detail/River-Lake-Water-Cleaning-Dredge-Vessel_60821459431.html?spm=a2700.7724857.normalList.1.73eb7eb1KNpZW7&s=p
+* https://en.wikipedia.org/wiki/Sand_cleaning_machine
+* https://www.triplepundit.com/story/2016/3p-weekend-4-innovative-solutions-ocean-plastic-crisis/28361
 * ## All Components and Sub components
 *  Microcontroller: Arduino Mega 2560 
 
