@@ -16,7 +16,9 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 ![jsbfl](https://www.robotshop.com/media/files/images2/solarino-sand-beach-robotic-cleaner-descimage.jpg)
 
 2.   _**RF Controlled Garbage Cleaners**_ is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
-![kdfaegb](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle-sm.jpg) 
+![kdfaegb](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle-sm.jpg)
+ 
+                Fig.4:RF controlled machine
 
 3.  ___JuLong aquatic weed harvester___ is used to clean the aquatic weed, water hyacinth, reed, floating garbage etc. The harvester is of one engine, propelled by two paddle wheels with hydraulic system. The collecting cabin will be adjusted according to the collecting depth. Front collecting cabin, middle collecting cabin and rear collecting cabin are all made by stainless steel conveyor belt. All the gathering, collecting, draining and discharge work are fully automatic. The efficiency is very high, which is tens times of man power.
 
