@@ -9,15 +9,14 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 
 * ## Existing Solutions
 
-1.Solarino Sand Beach Cleaner Robot is a particular combination between our powerful tracked mobile robot XBOT and one of its working units; it is the first ecofriendly, remote-controlled beach cleaning machine able to move both on wet and dry sandy terrain and to remove rubbish and other foreign matter. Totally electrically driven, powered by full isolated GEL batteries and also by solar energy, silent, accurate and robust.
+1.   ___Solarino Sand Beach Cleaner Robot___ is a particular combination between our powerful tracked mobile robot XBOT and one of its working units; it is the first ecofriendly, remote-controlled beach cleaning machine able to move both on wet and dry sandy terrain and to remove rubbish and other foreign matter. Totally electrically driven, powered by full isolated GEL batteries and also by solar energy, silent, accurate and robust.
 
 ![jsbfl](https://www.robotshop.com/media/files/images2/solarino-sand-beach-robotic-cleaner-descimage.jpg)
 
-2.RF Controlled Garbage Cleaners is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
+2.   _**RF Controlled Garbage Cleaners**_ is a 4-wheel drive vehicle chassis equipped with a cleaning mechanism and a dirt bag for Garbage collection. Two high performance, high efficiency electrical motor drives the vehicle chassis and one electrical motor drives the cleaning mechanism. Cleaning mechanism of this beach cleaner robot is also equipped with a wire mesh, which separates the beach sand from the garbage.
 ![kdfaegb](https://nevonprojects.com/wp-content/uploads/2018/08/RF-Controlled-Beach-Cleaner-Robotic-Vehicle-sm.jpg) 
-![sg](C:\Users\Lenovo\Pictures\Screenshots.jpg)
 
-3. JuLong aquatic weed harvester is used to clean the aquatic weed, water hyacinth, reed, floating garbage etc. The harvester is of one engine, propelled by two paddle wheels with hydraulic system. The collecting cabin will be adjusted according to the collecting depth. Front collecting cabin, middle collecting cabin and rear collecting cabin are all made by stainless steel conveyor belt. All the gathering, collecting, draining and discharge work are fully automatic. The efficiency is very high, which is tens times of man power.
+3.  ___JuLong aquatic weed harvester___ is used to clean the aquatic weed, water hyacinth, reed, floating garbage etc. The harvester is of one engine, propelled by two paddle wheels with hydraulic system. The collecting cabin will be adjusted according to the collecting depth. Front collecting cabin, middle collecting cabin and rear collecting cabin are all made by stainless steel conveyor belt. All the gathering, collecting, draining and discharge work are fully automatic. The efficiency is very high, which is tens times of man power.
 ![c dn](http://www.dredger.com.cn/cms/public/uploads/image/20181031/1540948610522861.jpg)
 * ##  Referred Web pages for DIY Projects on beach cleaning robot
 * www.pololu.com
