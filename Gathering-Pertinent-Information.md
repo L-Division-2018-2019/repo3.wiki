@@ -83,22 +83,22 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
          <tr>
             <td>Arduino Mega 2560 </td>
             <td>The Arduino Mega is a microcontroller board based on the ATmega1280 (datasheet). It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with an AC-to-DC adapter or battery to get started.</td>
-            <td>www.digikey.in</td>
+            <td>https://www.digikey.in/en/product-highlight/a/arduino/mega-mcu-board</td>
          </tr>
          <tr>
             <td> Motor Driving IC L239D </td>
             <td>L293D is a typical Motor driver or Motor Driver IC which allows DC motor to drive on either direction,it can drive small and quiet big motors as well, check the Voltage Specification at the end of this page for more info.It works on the concept of H-bridge</td>
-            <td>www.rakeshmondal.info<td/>
+            <td>https://www.rakeshmondal.info/L293D-Motor-Driver<td/>
          </tr>
          <tr>
          <td>IR Sensor</td>
          <td>An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.It can be used to detect obstacles and it is one of the common applications in real time</td>
-         <td>www.elprocus.com</td>
+         <td>https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/</td>
          </tr>
          <tr>
          <td>Ultrasonic sensor</td>
          <td>Ultrasonic Sensors measure the distance to the target by measuring the time between the emission and reception.It uses a single ultrasonic element for both emission and reception.This enables miniaturization of the sensor head.</td>
-         <td>www.keyence.com</td>
+         <td>https://www.keyence.com/ss/products/sensor/sensorbasics/ultrasonic/info/</td>
          </tr>
 
       </table>
