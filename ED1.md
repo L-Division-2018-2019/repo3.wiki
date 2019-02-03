@@ -23,3 +23,31 @@
   |What function are expected from the robot?|It should detect ,pick and store the garbage.|Function|
   |Do you any indication when the load capacity of the robot is full? | It should give a continous beep sound. | Function|
    
+
+
+## Pair-Wise Comparison chart
+
+
+
+                                      TABLE.2:
+
+|  Goals  |  Cost  |  Portable  |  Safety  |  Eco friendly  |  Storage Capacity  |  Power  |  Score  |
+|  --------   |  ---------  |  ---------   |  ---------  |  ---------  |  --------   |  ---------    |  ---------    |
+|Cost|****|0|0|0|0|0|0|
+|Portable|1|****|0|0|0|0|1|
+|Safety|1|1|****|1|1|1|5|
+|Eco friendly|1|1|0|****|1|1|4|
+|Storage Capacity|1|1|0|0|****|0|2|
+|Power|1|1|0|0|1|****|3|
+
+### Goals in order of decreasing value of importance:
+1.  Safety
+2.  Eco-Friendly
+3.  Power
+4.  Storage capacity
+5.  Portable 
+6.  Cost
+
+
+
+
