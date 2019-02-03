@@ -20,16 +20,9 @@
   |How should the robot interact with the garbage?| It should detect ,pick and store the garbage.| Constraint|
   |How long will the power of robot last?| It should work for atleast 3 hours.| Constraint|
   |How much load of garbage will the robot be able to hold?| Capacity of bin should be of 3 kg.|Constraint|
-  |What function are expected from the robot?|It should detect ,pick and store the garbage.|Function|
+  |What function are expected from the robot?|It should detect ,pick and store the garbage. |Function|
   |Do you any indication when the load capacity of the robot is full? | It should give a continous beep sound. | Function|
 
-1.1 Client's objectives :
-
-   |   Sl.No.   |   Objective   |
-   |--|---|
-   |1|Cleaniness|
-|2|Affordable|
-|3|Self Detection|
 
 
 ## Pair-Wise Comparison chart
@@ -55,8 +48,26 @@
 5.  Portable 
 6.  Cost
 
+
+## 1.1 Client's objectives :
+
+   |   Sl.No.   |   Objective   |
+   |--|---|
+   |1|Cleaniness|
+|2|Affordable|
+|3|Self Detection|
+
+
 ## Problem definition Version 1.1
-A cost efficient robot with sensors installed in it with in turn helps to detect, pick the garbage from both water and land to keep our beaches and land clean.
+"Design a cost efficient robot with sensors installed in it with in turn helps to detect, pick the garbage from both water and land to keep our beaches and land clean".
+
+
+## 1.2 Constraints
+ 1. Size of the robot
+ 2. Capacity of the garbage carriage
+ 3. Operating time of the robot
+
+
 
 
 
