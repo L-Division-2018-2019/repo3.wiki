@@ -22,7 +22,14 @@
   |How much load of garbage will the robot be able to hold?| Capacity of bin should be of 3 kg.|Constraint|
   |What function are expected from the robot?|It should detect ,pick and store the garbage.|Function|
   |Do you any indication when the load capacity of the robot is full? | It should give a continous beep sound. | Function|
-   
+
+1.1 Client's objectives :
+
+   |   Sl.No.   |   Objective   |
+   |--|---|
+   |1|Cleaniness|
+|2|Affordable|
+|3|Self Detection|
 
 
 ## Pair-Wise Comparison chart
@@ -47,6 +54,9 @@
 4.  Storage capacity
 5.  Portable 
 6.  Cost
+
+## Problem definition Version 1.1
+A cost efficient robot with sensors installed in it with in turn helps to detect, pick the garbage from both water and land to keep our beaches and land clean.
 
 
 
