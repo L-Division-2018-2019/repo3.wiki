@@ -12,30 +12,14 @@
                                         TABLE.1:
   |  Question   |   Answer   |   Category   |
    |   ---------    |  ---------  |  ---------  |
-  | For how much hour will this machine operate | Atleast three hours or more than that | Constraints |  
-
-
-
-
-
-
-
-
-
-
-
-## Pair-Wise Comparison chart
-                                      TABLE.2:
-|  Goals  |  Cost  |  Portable  |  Safety  |  Eco friendly  |  Storage Capacity  |  Power  |  Score  |
-|  --------   |  ---------  |  ---------   |  ---------  |  ---------  |  --------   |  ---------    |  ---------    |
-|Cost|****|0|0|0|0|0|0|
-|Portable|1|****|0|0|0|0|1|
-|Safety|1|1|****|1|1|1|5|
-|Eco friendly|1|1|0|****|1|1|4|
-|Storage Capacity|1|1|0|0|****|0|2|
-|Power|1|1|0|0|1|****|3|
-
-
-
-
-
+  | How will be robot be used ? | To keep our surrounding clean and healthy. |Objective |  
+  |How much can it cost ? | It should be around 4000 to 8000 rupees. | Objective. |
+  |What are the features that can be expected from the robot? | It should detect ,pick and store the garbage. | Objective|
+  |Where robot is supposed to work(land or water)? | It should work in both medium (water & land).|Objective|
+  |What is the expected size of the robot? | It should be of 60x30 cm.| Constraint |
+  |How should the robot interact with the garbage?| It should detect ,pick and store the garbage.| Constraint|
+  |How long will the power of robot last?| It should work for atleast 3 hours.| Constraint|
+  |How much load of garbage will the robot be able to hold?| Capacity of bin should be of 3 kg.|Constraint|
+  |What function are expected from the robot?|It should detect ,pick and store the garbage.|Function|
+  |Do you any indication when the load capacity of the robot is full? | It should give a continous beep sound. | Function|
+   
