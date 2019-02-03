@@ -28,7 +28,7 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
 ![sdfgn](http://www.dredger.com.cn.img.800cdn.com/cms/public/uploads/image/20181031/1540948610522861.jpg)
 
                            Fig.5:JuLong aquatic weed harvester
-* ##  Referred Web pages for DIY Projects on beach cleaning robot
+* ##  Referred Web pages for Projects on beach cleaning robot
 * www.pololu.com
 * https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 * http://www.sistemaolimpo.org/midias/uploads/d7abd08b1e341fcd029c5ca0e3ca2218.pdfwww.sistemaolimpo.org
