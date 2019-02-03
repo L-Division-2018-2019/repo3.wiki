@@ -67,6 +67,14 @@
  2. Capacity of the garbage carriage
  3. Operating time of the robot
 
+## Problem definition Version 1.2
+
+
+
+## 1.3 Functions
+
+## Problem definition Version 1.3
+ 
 
 
 
