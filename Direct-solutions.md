@@ -19,7 +19,9 @@ These robots are powered by sun and waves. Use no fuel , produce no emission and
 
 ## Referenes
 [1]https://www.express.co.uk/finance/city/638166/New-cleaner-SeaVax-has-solution-to-ocean-plastic-waste
+
 [2]http://www.bluebird-electric.net/oceanography/Ocean_Plastic_International_Rescue/SeaVax_Model_Development_Solar_Powered_Robotic_Vacuum_Pump_Cyclonic_Water_Cleaning_Boat.htm
+
 [3]https://www.roboticstomorrow.com/content.php?post_type=1919
 
 
