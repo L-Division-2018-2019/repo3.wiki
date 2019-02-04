@@ -25,7 +25,7 @@
   |What is the mechanism you want for transferring the garbage to the garbage carrier?|It should have a conveyor belt for transferring.|Function|
 
 ## Pair-Wise Comparison chart
-a
+
 
 
                                       TABLE.2:
