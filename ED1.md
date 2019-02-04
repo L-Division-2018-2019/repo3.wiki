@@ -33,31 +33,31 @@
 
                                       TABLE.2:DESIGN OBJECTIVES
 
-|  Goals  |  Cost  |  Portable  |  Safety  |  Eco friendly  |  Storage Capacity  |  Power  |  Score  |
+|  Goals  |  Cleaniness |  Portable  | Affordable |  Eco friendly  |  Storage Capacity(bin)  | Battery backup |  Score  |
 |  --------   |  ---------  |  ---------   |  ---------  |  ---------  |  --------   |  ---------    |  ---------    |
-|Cost|****|0|0|0|0|0|0|
-|Portable|1|****|0|0|0|0|1|
-|Safety|1|1|****|1|1|1|5|
-|Eco friendly|1|1|0|****|1|1|4|
-|Storage Capacity|1|1|0|0|****|0|2|
-|Power|1|1|0|0|1|****|3|
+|Cleaniness|****|1|1|1|1|1|5|
+|Portable|0|****|1|1|0|0|2|
+|Affordable |0|0|****|0|0|0|0|
+|Eco friendly|0|0|0|****|1|1|4|
+|Storage Capacity(bin)|1|1|0|0|****|0|2|
+|Battery backup |1|1|0|0|1|****|3|
 
 ### Goals in order of decreasing value of importance:
 1.  Safety
 2.  Eco-Friendly
-3.  Power
+3.  Battery backup
 4.  Storage capacity
 5.  Portable 
-6.  Cost
+6.  Cleaniness
 
 
 ## 1.1 Client's objectives :
 
    |   Sl.No.   |   Objective   |
    |--|---|
-   |1|Cleaniness|
-|2|Affordable|
-|3|Self Detection|
+   |1|Cleaniness(to keep the water and shore clean)|
+|2|Affordable (price must range in between 5000 to 8000)|
+|3|Detection(|
 |4|Amphibious|
 
 ## Problem definition Version 1.1
@@ -87,6 +87,12 @@
 
 ## Problem definition Version 1.3
  "Design a cost efficient, portable, amphibious robot with sensors installed in it which in turn helps to detect, picks the garbage which is in the form of plastics, paper and leaves and stores the garbage altogether in the garbage carrier with the help of a conveyor belt and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
+
+
+![hfcgg](https://qph.fs.quoracdn.net/main-qimg-7e9bffe54368b1b73fdd802d51a583ae.webp)
+
+
+https://www.quora.com/What-sensor-is-used-to-differentiate-plastic-from-other-waste
 
 
 
