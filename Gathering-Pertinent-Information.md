@@ -102,3 +102,14 @@ Beach cleaners are machines that remove unwanted materials from beaches and make
          </tr>
 
       </table>
+* ## Market and online price
+
+  ![fkhsdk](http://www.dredger.com.cn.img.800cdn.com/uploads/product/20181031091851137.jpg)
+
+                    Fig.9: Weed cleaner robot
+
+  ![smcjk](https://sc01.alicdn.com/kf/HTB1WoylXODxK1Rjy1zc761GeXXaO/Widely-Weeding-Cutting-Vessel-for-sale.png)
+
+                     Fig.10: Beach cleaner machine
+
+The estimated price of the machine which is available in the market is around sixty thousand to ten lakhs rupees.
