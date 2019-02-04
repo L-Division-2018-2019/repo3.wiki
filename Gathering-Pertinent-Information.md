@@ -117,7 +117,7 @@ The estimated price of the machine which is available in the market is around si
 
 ## Reference:
  
-[1]www.pololu.com
+[1]https://www.pololu.com
 
 [2]https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
