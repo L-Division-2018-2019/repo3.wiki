@@ -66,20 +66,25 @@
 
 ## 1.2 Constraints
 |   Sl. No.  |   Constraints   |
-| ----  |     -----   |
+| ----  |  ----- |
  |1| Size of the robot|
  |2|Capacity of the garbage carriage|
  |3| Operating time of the robot|
+|4| Interaction only with the garbage|
 
 ## Problem definition Version 1.2
 
 "Design a cost efficient, portable, amphibious robot with sensors installed in it with in turn helps to detect, pick the garbage and store the garbage in the garbage carrier and it can work upto three hours."
 
 ## 1.3 Functions
-1. Detecting garbage
-2. Giving indication
-3. transferring garbage
-4. differentiating garbage
+|   Sl. No.  |   Functions   |
+| ----  |  ----- |
+|1|Detecting garbage|
+|2| Giving indication|
+|3|Transferring garbage|
+|4|Differentiating garbage|
+
+
 ## Problem definition Version 1.3
  "Design a cost efficient, portable, amphibious robot with sensors installed in it with in turn helps to detect, picks the garbage which is in the form of plastics, paper and dry leaves separately and stores the garbage altogether in the garbage carrier with the help of a conveyor belt and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
 
