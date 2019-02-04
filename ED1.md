@@ -15,7 +15,7 @@
   | How will the robot be used ? | To keep our surrounding clean and healthy. |Objective |  
   |How much can it cost ? | It should be around 4000 to 8000 rupees. | Objective. |
   |What are the features that can be expected from the robot? | It should detect ,pick and store the garbage. | Objective|
-  |Where robot is supposed to work(land or water)? | It should be amphibious i.e., working in both medium (water & land).|Objective|
+  |Where robot is supposed to work(land or water)? | It should be amphibious i.e., working in both water & land.|Objective|
   |What is the expected size of the robot? | It should be of 60x30 cm.| Constraint |
   |How should the robot interact with the garbage?| It should detect ,pick and store the garbage.| Constraint|
   |How long will the power of robot last?| It should work for atleast 3 hours.| Constraint|
@@ -23,7 +23,7 @@
   |What function are expected from the robot?|It should detect ,pick and store the garbage. |Function|
   |Do you need any indication when the load capacity of the robot is full? | It should give a continous beep sound.|Function|
   |What is the mechanism you want for transferring the garbage to the garbage carrier?|It should have a conveyor belt for transferring.|Function|
-  |Do you want the robot to differentiate between the different kinds of garbage?|It should be able to separately detect plastics, paper and dry leaves.|Function| 
+  |Do you want the robot to differentiate between the different kinds of garbage?|It should detect only plastics, paper and dry leaves.|Function| 
 
   
 
