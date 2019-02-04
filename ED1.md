@@ -21,12 +21,11 @@
   |How long will the power of robot last?| It should work for atleast 3 hours.| Constraint|
   |How much load of garbage will the robot be able to hold?| Capacity of bin should be of 3 kg.|Constraint|
   |What function are expected from the robot?|It should detect ,pick and store the garbage. |Function|
-  |Do you any indication when the load capacity of the robot is full? | It should give a continous beep sound. | Function|
-
-
+  |Do you need any indication when the load capacity of the robot is full? | It should give a continous beep sound. | Function|
+  |What is the mechanism you want for transferring the garbage to the garbage carrier?|It should have a conveyor belt for transferring.|Function|
 
 ## Pair-Wise Comparison chart
-
+a
 
 
                                       TABLE.2:
@@ -74,8 +73,9 @@
 ## 1.3 Functions
 1. Detecting garbage
 2. Giving indication
+3. transferring garbage
 ## Problem definition Version 1.3
- "Design a cost efficient portable robot with sensors installed in it with in turn helps to detect, pick the garbage and store the garbage in the garbage carrier and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
+ "Design a cost efficient portable robot with sensors installed in it with in turn helps to detect, pick the garbage and store the garbage in the garbage carrier with the help of a conveyor belt and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
 
 
 
