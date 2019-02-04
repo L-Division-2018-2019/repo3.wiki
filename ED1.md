@@ -12,7 +12,7 @@
                                         TABLE.1:CASE STUDY
   |  Question   |   Answer   |   Category   |
    |   ---------    |  ---------  |  ---------  |
-  | How will be robot be used ? | To keep our surrounding clean and healthy. |Objective |  
+  | How will the robot be used ? | To keep our surrounding clean and healthy. |Objective |  
   |How much can it cost ? | It should be around 4000 to 8000 rupees. | Objective. |
   |What are the features that can be expected from the robot? | It should detect ,pick and store the garbage. | Objective|
   |Where robot is supposed to work(land or water)? | It should be amphibious i.e., working in both medium (water & land).|Objective|
@@ -58,16 +58,18 @@
    |1|Cleaniness|
 |2|Affordable|
 |3|Self Detection|
-
+|4|Amphibious|
 
 ## Problem definition Version 1.1
 "Design a cost efficient, amphibious robot with sensors installed in it which in turn helps to detect, pick the garbage from both water and land to keep our beaches and land clean".
 
 
 ## 1.2 Constraints
- 1. Size of the robot
- 2. Capacity of the garbage carriage
- 3. Operating time of the robot
+|   Sl. No.  |   Constraints   |
+| ----  |     -----   |
+ |1| Size of the robot|
+ |2|Capacity of the garbage carriage|
+ |3| Operating time of the robot|
 
 ## Problem definition Version 1.2
 
