@@ -1,7 +1,10 @@
 # DIRECT SOLUTION
 ## Sea Vax- Robotic Vaccum Ship
-![figure 1. SEA VAX](http://www.bluebird-electric.net/oceanography/Ocean_Plastic_International_Rescue/Ocean_Rescue_International_Pictures/seavax-tank-testing-pv-panels-tracking.jpg)
-    Sea Vax is a satellite-controlled aluminium platform powered by sun and wind. Sea Vax basically operates as a giant vaccum cleaner chewing up all the toxic garbage.[1]
+![kjdsf](http://www.bluebird-electric.net/oceanography/Ocean_Plastic_International_Rescue/Ocean_Rescue_International_Pictures/seavax-tank-testing-pv-panels-tracking.jpg)
+
+                       Fig.1:  SEA VAX
+
+Sea Vax is a satellite-controlled aluminium platform powered by sun and wind. Sea Vax basically operates as a giant vaccum cleaner chewing up all the toxic garbage.[1]
 1. SEAVAX AVOIDS FISH & PLANKTON - It adjusts parameters selectively to target microplastics and shuts down if necessary to protect marine life.
 2. RECOVERED PLASTIC IS RECYCLED - Giving 80% MARPOL grade clean diesel or other products, so conserving oil reserves.
 3. LOGISTICS - Emptying SeaVax ships at sea in rotation & delivering harvested plastic waste to treatment plants on land.
@@ -12,6 +15,8 @@
 ## Liquid Robotics
 
 ![figure 2. Liquid robotics](https://www.roboticstomorrow.com/images/upload/images/31580967.jpg)
+
+           Fig.2: Liquid robotics
 
 These robots are powered by sun and waves. Use no fuel , produce no emission and can travel 2000 miles using only wave power.This device floats on the water after being set out from a helicopter or a boat. It can track the source of the spill and concentrate on cleaning the spill in that area. There is a compartment in the middle of robot containing oil hungry bacteria. As the oil splashes into the compartment, the bacteria degrades the oil after which clean ocean water is released back into ocean.[3]
 
