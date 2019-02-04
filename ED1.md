@@ -9,7 +9,7 @@
 * ### _User_                    : Public
 
                                          
-                                        TABLE.1:
+                                        TABLE.1:CASE STUDY
   |  Question   |   Answer   |   Category   |
    |   ---------    |  ---------  |  ---------  |
   | How will be robot be used ? | To keep our surrounding clean and healthy. |Objective |  
@@ -31,7 +31,7 @@
 
 
 
-                                      TABLE.2:
+                                      TABLE.2:DESIGN OBJECTIVES
 
 |  Goals  |  Cost  |  Portable  |  Safety  |  Eco friendly  |  Storage Capacity  |  Power  |  Score  |
 |  --------   |  ---------  |  ---------   |  ---------  |  ---------  |  --------   |  ---------    |  ---------    |
