@@ -69,12 +69,13 @@
 
 ## Problem definition Version 1.2
 
-
+"Design a cost efficient portable robot with sensors installed in it with in turn helps to detect, pick the garbage and store the garbage in the garbage carrier and it can work upto three hours."
 
 ## 1.3 Functions
-
+1. Detecting garbage
+2. Giving indication
 ## Problem definition Version 1.3
- 
+ "Design a cost efficient portable robot with sensors installed in it with in turn helps to detect, pick the garbage and store the garbage in the garbage carrier and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
 
 
 
