@@ -117,25 +117,24 @@ The estimated price of the machine which is available in the market is around si
 
 ## Reference:
  
-[1] www.pololu.com
+[1]www.pololu.com
 
-[2] https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
+[2]https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/
 
-[3] http://www.sistemaolimpo.org/midias/uploads/d7abd08b1e341fcd029c5ca0e3ca2218.pdfwww.sistemaolimpo.org
+[3]http://www.sistemaolimpo.org/midias/uploads/d7abd08b1e341fcd029c5ca0e3ca2218.pdfwww.sistemaolimpo.org
 
-[4] http://www.dredger.com.cn/product/32.html
+[4]http://www.dredger.com.cn/product/32.html
 
-[5] https://youtu.be/l75gbtXfUQk
+[5]https://youtu.be/l75gbtXfUQk
 
-[6] https://www.researchgate.net/publication/277016928_In-water_surface_cleaning_robot_concept_locomotion_and_stability
+[6]https://www.researchgate.net/publication/277016928_In-water_surface_cleaning_robot_concept_locomotion_and_stability
 
-[7] http://www.beachcleaner.com/beach-cleaner-methods.html
+[7]http://www.beachcleaner.com/beach-cleaner-methods.html
 
-[8] https://www.skyfilabs.com/project-ideas/water-cleaning-boat
+[8]https://www.skyfilabs.com/project-ideas/water-cleaning-boat
 
-[9] https://www.alibaba.com/product-detail/River-Lake-Water-Cleaning-Dredge-Vessel_60821459431.html?
-spm=a2700.7724857.normalList.1.73eb7eb1KNpZW7&s=p
+[9]https://www.alibaba.com/product-detail/River-Lake-Water-Cleaning-Dredge-Vessel_60821459431.html?spm=a2700.7724857.normalList.1.73eb7eb1KNpZW7&s=p
 
-[10] https://en.wikipedia.org/wiki/Sand_cleaning_machine
+[10]https://en.wikipedia.org/wiki/Sand_cleaning_machine
 
-[11] https://www.triplepundit.com/story/2016/3p-weekend-4-innovative-solutions-ocean-plastic-crisis/28361
+[11]https://www.triplepundit.com/story/2016/3p-weekend-4-innovative-solutions-ocean-plastic-crisis/28361
