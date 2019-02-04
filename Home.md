@@ -7,7 +7,7 @@ ___Cleanliness___ is an important factor of life. It is one of the most importan
 ![kfhfsh](https://cdn-30-skcir4i63ajp.netdna-ssl.com/wp-content/uploads/2018/11/Cleanliness-Drive-held-in-Naharlagun.jpg)
 
 
-### Group Helpers:
+### Group Members:
 
 1208 : Raksha 
 
