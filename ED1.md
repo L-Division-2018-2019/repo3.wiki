@@ -86,7 +86,7 @@
 
 
 ## Problem definition Version 1.3
- "Design a cost efficient, portable, amphibious robot with sensors installed in it with in turn helps to detect, picks the garbage which is in the form of plastics, paper and dry leaves separately and stores the garbage altogether in the garbage carrier with the help of a conveyor belt and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
+ "Design a cost efficient, portable, amphibious robot with sensors installed in it with in turn helps to detect, picks the garbage which is in the form of plastics, paper and leaves separately and stores the garbage altogether in the garbage carrier with the help of a conveyor belt and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
 
 
 
