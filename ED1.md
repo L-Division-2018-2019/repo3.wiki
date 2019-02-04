@@ -74,7 +74,7 @@
 
 ## Problem definition Version 1.2
 
-"Design a cost efficient, portable, amphibious robot with sensors installed in it with in turn helps to detect, pick the garbage and store the garbage in the garbage carrier and it can work upto three hours."
+"Design a cost efficient, portable, amphibious robot with sensors installed in it which in turn helps to detect, pick the garbage and store the garbage in the garbage carrier and it can work upto three hours."
 
 ## 1.3 Functions
 |   Sl. No.  |   Functions   |
@@ -86,7 +86,7 @@
 
 
 ## Problem definition Version 1.3
- "Design a cost efficient, portable, amphibious robot with sensors installed in it with in turn helps to detect, picks the garbage which is in the form of plastics, paper and leaves separately and stores the garbage altogether in the garbage carrier with the help of a conveyor belt and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
+ "Design a cost efficient, portable, amphibious robot with sensors installed in it which in turn helps to detect, picks the garbage which is in the form of plastics, paper and leaves separately and stores the garbage altogether in the garbage carrier with the help of a conveyor belt and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
 
 
 
