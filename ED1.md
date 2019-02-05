@@ -55,7 +55,7 @@
    |   Sl.No.   |   Objective   |
    |--|---|
    |1|To keep our surrounding clean and healthy|
-|2|It should be around 4000 to 10000 rupees|
+|2|Cost should be around 4000 to 10000 rupees|
 |3|It should detect ,pick and store the garbage|
 |4|It should be amphibious i.e., working in both water & land|
 
@@ -66,9 +66,9 @@
 ## 1.2 Constraints
 |   Sl. No.  |   Constraints   |
 | ----  |  ----- |
- |1| Size of the robot|
- |2|Capacity of the garbage carriage|
- |3| Operating time of the robot|
+ |1| Size of the robot(80x30x50 cm)|
+ |2|Capacity of the garbage carriage(3 kg)|
+ |3| Operating time of the robot (3 hours)|
 |4| Interaction only with the garbage|
 
 ## Problem definition Version 1.2
@@ -77,8 +77,8 @@
 
 ## 1.3 Functions
 |   Sl. No.  |   Functions   |
-| ----  |  ----- |
-|1|Detecting garbage|
+| ----  |  ----- | 
+|1|Detecting garbage (using IR sensor)|
 |2|Picking garbage|
 |3|Transferring garbage|
 |4|Giving indication|
