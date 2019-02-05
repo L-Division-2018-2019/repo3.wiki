@@ -37,10 +37,10 @@
 |  --------   |  ---------  |  ---------   |  ---------  |  ---------  |  --------   |  ---------    |  ---------    |
 |Cleanliness|****|1|1|1|1|1|5|
 |Portable|0|****|1|1|0|0|2|
-|Affordable |0|0|****|0|0|0|0|
-|Eco friendly|0|0|0|****|1|1|4|
-|Storage Capacity(bin)|1|1|0|0|****|0|2|
-|Battery backup |1|1|0|0|1|****|3|
+|Affordable |0|0|****|1|0|0|1|
+|Eco friendly|0|0|0|****|0|0|0|
+|Storage Capacity(bin)|0|1|1|1|****|0|3|
+|Battery backup |0|1|1|1|1|****|4|
 
 ### Goals in order of decreasing value of importance:
 1.  Cleanliness
