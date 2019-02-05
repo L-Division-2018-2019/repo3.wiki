@@ -92,6 +92,9 @@
 ![hfcgg](https://qph.fs.quoracdn.net/main-qimg-7e9bffe54368b1b73fdd802d51a583ae.webp)
 
 
+Citation:
+Author- Ed Cook
+Date- 09/09/2018
 https://www.quora.com/What-sensor-is-used-to-differentiate-plastic-from-other-waste
 
 
