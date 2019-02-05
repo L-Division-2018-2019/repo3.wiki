@@ -25,6 +25,15 @@
   |Should the machine give any notifications?| It should notify the detection,pick-up and storage the garbage.|Function|
   |Do you want the robot to differentiate between the different kinds of garbage?|It should detect only plastics, paper and dry leaves.|Function| 
 
+## 1.1 Client's objectives :
+
+   |   Sl.No.   |   Objective   |
+   |--|---|
+   |1|To keep our surrounding clean and healthy|
+|2|Cost should be around 4000 to 10000 rupees|
+|3|It should detect ,pick and store the garbage|
+|4|It should be amphibious i.e., working in both water & land|
+
   
 
 ## Pair-Wise Comparison chart
@@ -49,15 +58,6 @@
 4.  Portable 
 5.  Affordable
 6.  Eco-friendly
-
-## 1.1 Client's objectives :
-
-   |   Sl.No.   |   Objective   |
-   |--|---|
-   |1|To keep our surrounding clean and healthy|
-|2|Cost should be around 4000 to 10000 rupees|
-|3|It should detect ,pick and store the garbage|
-|4|It should be amphibious i.e., working in both water & land|
 
 ## Problem definition Version 1.1
 "Design a cost efficient, amphibious robot with sensors installed in it which in turn helps to detect, pick the garbage from both water and land to keep our beaches and land clean".
