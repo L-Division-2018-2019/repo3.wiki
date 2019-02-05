@@ -14,7 +14,7 @@
   |   ---------    |  ---------  |  ---------  |
   | How will the robot be used ? | To keep our surrounding clean and healthy. |Objective |  
   |How much can it cost ? | It should be around 4000 to 10000 rupees. | Objective. |
-   |What is the mechanism you want for transferring the garbage to the garbage carrier?|It should have a conveyor belt for transferring.| Objective|
+   |What is the mechanism you want for transferring the garbage to the garbage carrier?|It should have a conveyor belt for transferring the garbage.| Objective|
   |Where robot is supposed to work(land or water)? | It should be amphibious i.e., working in both water & land.|Objective|
   |What is the expected size of the robot? | It should be of 60x30 cm.| Constraint |
   |How should the robot interact with the garbage?| It should detect ,pick and store the garbage.| Constraint|
@@ -31,7 +31,7 @@
    |--|---|
    |1|To keep our surrounding clean and healthy|
 |2|Cost should be around 4000 to 10000 rupees|
-|3|It should detect ,pick and store the garbage|
+|3|It should have a conveyor belt for transferring|
 |4|It should be amphibious i.e., working in both water & land|
 
   
@@ -60,20 +60,19 @@
 6.  Eco-friendly
 
 ## Problem definition Version 1.1
-"Design a cost efficient, amphibious robot with sensors installed in it which in turn helps to detect, pick the garbage from both water and land to keep our beaches and land clean".
+Design a Beach cleaning robot which should use a conveyor belt for transferring garbage to maintain efficiency rate.The machine should cost between rupees 4000-10000 and should also be amphibious i.e working on land as well water.
 
 
 ## 1.2 Constraints
 |   Sl. No.  |   Constraints   |
 | ----  |  ----- |
  |1| Size of the robot(80x30x50 cm)|
- |2|Capacity of the garbage carriage(3 kg) because of bu|
+ |2|Capacity of the garbage carriage(3 kg) because of buoyancy|
  |3| Operating time of the robot (3 hours)|
 |4| Interaction only with the garbage|
 
 ## Problem definition Version 1.2
-
-"Design a cost efficient, portable, amphibious robot with sensors installed in it which in turn helps to detect, pick the garbage and store the garbage in the garbage carrier and it can work upto three hours."
+"Design a Beach cleaning robot which should use a conveyor belt for transferring garbage to maintain efficiency rate.The machine should cost between rupees 4000-10000 and should also be amphibious i.e working on land as well water.The machine should be of size 80x30x50cm. The capacity of the garbage carrier should be 3kg. The battery should be capable to operate for at least 4 hours at one stretch and the machine should only interact with garbage."
 
 ## 1.3 Functions
 |   Sl. No.  |   Functions   |
