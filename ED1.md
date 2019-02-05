@@ -11,9 +11,9 @@
                                          
                                         TABLE.1:CASE STUDY
   |  Question   |   Answer   |   Category   |
-   |   ---------    |  ---------  |  ---------  |
+  |   ---------    |  ---------  |  ---------  |
   | How will the robot be used ? | To keep our surrounding clean and healthy. |Objective |  
-  |How much can it cost ? | It should be around 4000 to 8000 rupees. | Objective. |
+  |How much can it cost ? | It should be around 4000 to 10000 rupees. | Objective. |
   |What are the features that can be expected from the robot? | It should detect ,pick and store the garbage. | Objective|
   |Where robot is supposed to work(land or water)? | It should be amphibious i.e., working in both water & land.|Objective|
   |What is the expected size of the robot? | It should be of 60x30 cm.| Constraint |
@@ -48,17 +48,17 @@
 3.  Battery backup
 4.  Storage capacity
 5.  Portable 
-6.  Cleaniness
+6.  Cleanliness
 
 
 ## 1.1 Client's objectives :
 
    |   Sl.No.   |   Objective   |
    |--|---|
-   |1|Cleaniness(to keep the water and shore clean)|
-|2|Affordable (price must range in between 5000 to 8000)|
-|3|Detection(|
-|4|Amphibious|
+   |1|To keep our surrounding clean and healthy|
+|2|It should be around 4000 to 10000 rupees|
+|3|It should detect ,pick and store the garbage|
+|4|It should be amphibious i.e., working in both water & land|
 
 ## Problem definition Version 1.1
 "Design a cost efficient, amphibious robot with sensors installed in it which in turn helps to detect, pick the garbage from both water and land to keep our beaches and land clean".
@@ -83,6 +83,7 @@
 |2|Picking garbage|
 |3|Transferring garbage|
 |4|Giving indication|
+|5|Traversing the given distance|
 
 
 ## Problem definition Version 1.3
