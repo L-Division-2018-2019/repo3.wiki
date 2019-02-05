@@ -79,13 +79,13 @@ Design a Beach cleaning robot which should use a conveyor belt for transferring 
 | ----  |  ----- | 
 |1|Detecting garbage (using IR sensor)|
 |2|Picking garbage|
-|3|Transferring garbage|
+|3|Notifying|
 |4|Giving indication|
-|5|Traversing the given distance|
+|5|Traversing the given distance of at least 25m.|
 
 
 ## Problem definition Version 1.3
- "Design a cost efficient, portable, amphibious robot with sensors installed in it which in turn helps to detect, picks the garbage which is in the form of plastics, paper and leaves and stores the garbage altogether in the garbage carrier with the help of a conveyor belt and it can work upto three hours, along with the indication when the load capacity of the garbage carrier is full."
+"Design a Beach cleaning robot which should use a conveyor belt for transferring garbage to maintain efficiency rate.The machine should cost between rupees 4000-10000 and should also be amphibious i.e working on land as well water.The machine should be of size 80x30x50cm. The capacity of the garbage carrier should be 3kg. The battery should be capable to operate for at least 4 hours at one stretch and the machine should only interact with garbage.The machine should be able to pick garbage. The machine should notify detection,Picking-up and storage of garbage and should also indicate when the storage bin is full. The machine should at least traverse a distance of 25m."
 
 
 ![hfcgg](https://qph.fs.quoracdn.net/main-qimg-7e9bffe54368b1b73fdd802d51a583ae.webp)
