@@ -33,9 +33,9 @@
 
                                       TABLE.2:DESIGN OBJECTIVES
 
-|  Goals  |  Cleaniness |  Portable  | Affordable |  Eco friendly  |  Storage Capacity(bin)  | Battery backup |  Score  |
+|  Goals  |  Cleanliness |  Portable  | Affordable |  Eco friendly  |  Storage Capacity(bin)  | Battery backup |  Score  |
 |  --------   |  ---------  |  ---------   |  ---------  |  ---------  |  --------   |  ---------    |  ---------    |
-|Cleaniness|****|1|1|1|1|1|5|
+|Cleanliness|****|1|1|1|1|1|5|
 |Portable|0|****|1|1|0|0|2|
 |Affordable |0|0|****|0|0|0|0|
 |Eco friendly|0|0|0|****|1|1|4|
@@ -43,12 +43,12 @@
 |Battery backup |1|1|0|0|1|****|3|
 
 ### Goals in order of decreasing value of importance:
-1.  Safety
+1.  Cleanliness
 2.  Eco-Friendly
 3.  Battery backup
 4.  Storage capacity
 5.  Portable 
-6.  Cleanliness
+6.  Affordable
 
 
 ## 1.1 Client's objectives :
