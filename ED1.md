@@ -44,12 +44,11 @@
 
 ### Goals in order of decreasing value of importance:
 1.  Cleanliness
-2.  Eco-Friendly
-3.  Battery backup
-4.  Storage capacity
-5.  Portable 
-6.  Affordable
-
+2.  Battery backup
+3.  Storage capacity
+4.  Portable 
+5.  Affordable
+6.  Eco-friendly
 
 ## 1.1 Client's objectives :
 
