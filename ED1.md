@@ -13,27 +13,25 @@
   |  Question   |   Answer   |   Category   |
   |   ---------    |  ---------  |  ---------  |
   | How will the robot be used ? | To keep our beaches clean and healthy. |Objective |  
-  |How much can it cost ? | It should be around 4000 to 10000 rupees. | Objective. |
-  |Where robot is supposed to work(land or water)? | It should be amphibious i.e., working in both water & land.|Objective|
-  |Do you want the robot to be portable? |It should be portable | Objective|
-  |What is the expected size of the robot? | It should be of 60x30 cm.| Constraint |
-  |How should the robot interact with the garbage?| It should detect ,pick and store the garbage.| Constraint|
+  |Where robot is supposed to work(land or water)? | It should be amphibious i.e., working in both water or land.|Objective|
+  |Do you want the robot to be portable? |Yes,it should be portable | Objective|
+  |What is the expected size of the robot? |the size of the robot should be similar to the average size of an  inverter | Constraint |
   |How long will the power of robot last?| It should work for at least 3 hours.| Constraint|
   |How much load of garbage will the robot be able to hold?| Capacity of bin should be of 3 kg.|Constraint|
+  |How much can it cost ? | It should be around 4000 to 10000 rupees. | Constraint |
   |What function are expected from the robot?|It should detect ,pick and store the garbage. |Function|
   |Do you need any indication when the load capacity of the robot is full? | It should give a continuous beep sound.|Function|
-  |Should the machine give any notifications?| It should notify the detection,pick-up and storage the garbage.|Function|
-  |Do you want the robot to differentiate between the different kinds of garbage?|It should detect only plastics, paper and dry leaves.|Function|
-  |What is the mechanism you want for transferring the garbage to the garbage carrier?|It should have a conveyor belt for transferring the garbage.| Function| 
+  |Should the machine give any notifications for detecting & picking ?| It should notify on detection,picking and storing the garbage.|Function|
+  |Do you want the robot to differentiate between the different kinds of garbage?|If it is possible, it should detect plastics, paper and dry leaves.|Function|
+  |What is the mechanism you want for transferring the garbage to the garbage carrier?|It should have a belt like structure for transferring the garbage.| Function| 
 
 ## 1.1 Client's objectives :
 
    |   Sl.No.   |   Objective   |
    |--|---|
    |1|To keep our beaches clean and healthy|
-|2|Cost should be around 4000 to 10000 rupees|
-|3|It should be amphibious i.e., working in both water & land|
-|4| It should be portable|
+|2|It should be amphibious i.e., working in both water or land|
+|3| It should be portable|
 
   
 
@@ -43,13 +41,12 @@
 
                                       TABLE.2:DESIGN OBJECTIVES
 
-|  Goals  |  Cleanliness |  Portable  | Affordable |  Eco friendly  |  Storage Capacity(bin)  |  Score  |
-|  --------   |  ---------  |  ---------   |  ---------  |  ---------  |  --------   |    ---------    |
-|Cleanliness|****|1|1|1|1|4|
-|Portable|0|****|1|1|0|2|
-|Affordable |0|0|****|1|0|1|
-|Eco friendly|0|0|0|****|0|0|
-|Storage Capacity(bin)|0|1|1|1|****|3|
+|  Goals  |  Cleanliness |  Portable  |  Eco friendly  |  Storage Capacity(bin)  |  Score  |
+|  --------   |  ---------  |  --------- |  ---------  |  --------   |    ---------    |
+|Cleanliness|****|1|1|1|3|
+|Portable|0|****|1|0|1|
+|Eco friendly|0|0|****|0|0|
+|Storage Capacity(bin)|0|1|1|****|2|
 
 
 ### Goals in order of decreasing value of importance:
@@ -61,19 +58,19 @@
 
 
 ## Problem definition Version 1.1
-**Design a Beach cleaning robot which uses a conveyor belt for transferring garbage .The machine should cost between  4000-10000 rupees and should also be amphibious i.e working on land as well as water.**
+**Design a Beach cleaning robot which uses a belt like structure for transferring garbage .The machine should cost between  4000-10000 rupees and should also be amphibious i.e working on land as well as water.**
 
 
 ## 1.2 Constraints
 |   Sl. No.  |   Constraints   |
 | ----  |  ----- |
  |1| Size of the robot(80x30x50 cm)|
- |2|Capacity of the garbage carriage(3 kg) because of buoyancy|
+ |2|Capacity of the garbage carriage (3 kg) because of buoyancy|
  |3| Operating time of the robot (3 hours)|
 
 
 ## Problem definition Version 1.2
-**"Design a Beach cleaning robot which uses a conveyor belt for transferring garbage.The machine should cost between  4000-10000 rupees and should also be amphibious i.e working on land as well as water.The machine should be of size 80x30x50cm. The capacity of the garbage carrier should be 3kg. The battery should be capable to operate for at least 4 hours at one stretch ."**
+**"Design a beach cleaning robot which uses a conveyor belt for transferring garbage.The machine should cost between  4000-10000 rupees and should also be amphibious i.e working on land as well as water.The machine should be of size 80x30x50cm. The capacity of the garbage carrier should be 3kg. The battery should be capable to operate for at least 4 hours at one stretch ."**
 
 ## 1.3 Functions
 |   Sl. No.  |   Functions   |
