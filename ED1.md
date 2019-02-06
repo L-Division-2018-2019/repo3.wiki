@@ -53,8 +53,7 @@
 1.  Cleanliness
 2.  Storage capacity
 3.  Portable 
-4.  Affordable
-5.  Eco-friendly
+4.  Eco-friendly
 
 
 ## Problem definition Version 1.1
