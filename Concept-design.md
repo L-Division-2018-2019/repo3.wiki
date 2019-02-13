@@ -24,6 +24,6 @@
 |  ----   | -----  |----|  ----|  --- |
 |Movement |
 |Picking|
-|Transferring |![screenshot 191](https://user-images.githubusercontent.com/44291539/52742873-c849f700-2ffe-11e9-8e33-6657f8bf727a.png)  
+|Transferring |![screenshot 191](https://user-images.githubusercontent.com/44291539/52742873-c849f700-2ffe-11e9-8e33-6657f8bf727a.png)  | ![ee_01](https://user-images.githubusercontent.com/44291539/52742962-f8919580-2ffe-11e9-88d2-7276ddffd945.jpg)|
 |Indication|
 
