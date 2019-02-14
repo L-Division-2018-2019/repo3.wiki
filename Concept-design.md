@@ -37,6 +37,8 @@
 
 ![capture1](https://user-images.githubusercontent.com/44291539/52739971-0e4f8c80-2ff8-11e9-97fc-0bec77391333.PNG)
 
+
+
 |  Function  |  Mean 1  |  Mean 2  |  Mean 3 |  Mean 4 |
 |  ----   | -----  |----|  ----|  --- |
 |Movement |![windmillsetup-58aa3](https://user-images.githubusercontent.com/44291539/52745495-2b3e8c80-3005-11e9-8a0a-f9145da3145d.png) |![download 2](https://user-images.githubusercontent.com/44291539/52745627-896b6f80-3005-11e9-8a60-e93a79b47027.jpg) |![download](https://user-images.githubusercontent.com/44291539/52745653-92f4d780-3005-11e9-87e0-b93bd609fafb.jpg)|![hydro-electric-turbine-blades-stock-images_csp3772065](https://user-images.githubusercontent.com/44291539/52745694-b455c380-3005-11e9-881a-95a03368ed75.jpg)|![images 4](https://user-images.githubusercontent.com/44291539/52745755-de0eea80-3005-11e9-96ba-8c6fb8637efa.jpg)|
