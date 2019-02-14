@@ -38,6 +38,11 @@
 ![capture1](https://user-images.githubusercontent.com/44291539/52739971-0e4f8c80-2ff8-11e9-97fc-0bec77391333.PNG)
 
 
+## Glass Box:
+
+![capture 2](https://user-images.githubusercontent.com/44291539/52759397-b9306c80-3031-11e9-8bb9-ad5f5126a65c.PNG)
+
+
 
 |  Function  |  Mean 1  |  Mean 2  |  Mean 3 |  Mean 4 |
 |  ----   | -----  |----|  ----|  --- |
