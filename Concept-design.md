@@ -24,7 +24,7 @@
 
 ![capture 2](https://user-images.githubusercontent.com/44291539/52759607-7f139a80-3032-11e9-86c3-f0e735d94558.PNG)
 
-
+## Morphological Chart:
 
 
 |  Function  |  Mean 1  |  Mean 2  |  Mean 3 |  Mean 4 |
