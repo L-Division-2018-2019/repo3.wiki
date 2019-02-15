@@ -55,7 +55,7 @@
 1.  Cleanliness
 2.  Storage capacity
 3.  Portable 
-4.  Eco-friendly
+4.  Use of standard parts
 
 
 ## Problem definition Version 1.1
