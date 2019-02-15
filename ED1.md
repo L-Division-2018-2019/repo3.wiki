@@ -13,7 +13,8 @@
   |  Question   |   Answer   |   Category   |
   |   ---------    |  ---------  |  ---------  |
   | How will the robot be used ? | To keep our beaches clean and healthy. |Objective |  
-  |Where robot is supposed to work(land or water)? | It should be amphibious i.e., working in both water or land.|Objective|
+  |Where robot is supposed to work(land or water)? | It should be working on water.|Objective|
+  |Does the robot require usage of standard parts(Yes or No)? | Yes, standard parts like conveyor belt is used.|Objective|
   |Do you want the robot to be portable? |Yes,it should be portable | Objective|
   |What is the expected size of the robot? |the size of the robot should be similar to the average size of an  inverter | Constraint |
   |How long will the power of robot last?| It should work for at least 3 hours.| Constraint|
@@ -30,8 +31,9 @@
    |   Sl.No.   |   Objective   |
    |--|---|
    |1|To keep our beaches clean and healthy|
-|2|It should be amphibious i.e., working in both water or land|
+|2|It should be  working on water|
 |3| It should be portable|
+|4| Efficient storage capacity|
 
   
 
@@ -41,11 +43,11 @@
 
                                       TABLE.2:DESIGN OBJECTIVES
 
-|  Goals  |  Cleanliness |  Portable  |  Eco friendly  |  Storage Capacity(bin)  |  Score  |
+|  Goals  |  Cleanliness |  Portable  |  Eco friendly  |  Use of standard parts  |  Score  |
 |  --------   |  ---------  |  --------- |  ---------  |  --------   |    ---------    |
 |Cleanliness|****|1|1|1|3|
 |Portable|0|****|1|0|1|
-|Eco friendly|0|0|****|0|0|
+|Use of standard parts|0|0|****|0|0|
 |Storage Capacity(bin)|0|1|1|****|2|
 
 
