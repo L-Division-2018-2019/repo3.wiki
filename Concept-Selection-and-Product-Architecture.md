@@ -6,3 +6,8 @@
 |Use of Standard Parts|6|
 |Storage Capacity|8|
 |Power Consumption|5|
+
+## PUGH Chart
+|Objectives|Weightage|Design Idea 1(samp)|Design Idea 2(saum)|Design Idea 3(Raksh)|Design Idea 4(roh)|
+|----|-----|-----|-----|-----|-------|
+|Cleanliness|9|Datum|-|+|-|
