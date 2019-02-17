@@ -1,3 +1,7 @@
+# Glass box
+
+![capture 2](https://user-images.githubusercontent.com/44291539/52916883-c8057080-330a-11e9-993d-215f30bc681b.PNG)
+
 ## Weights assigned to prioritized objectives
 |Objectives|Weightage|
 |----|----|
@@ -18,3 +22,13 @@
 |+ Score||0|5|23|8|
 |- Score||0|15|12|9|
 |**Total**||**0**|**-10**|**11**|**-1**|
+
+# Justification
+## Design Idea 1:
+|  Objective  | Score given | Justification|
+|  ----   |   -----   |  ---   |
+|Cleanliness|9|  |
+|Portability|7|  |
+|Use of Standard Parts|6|  |
+|Storage Capacity|8|   |
+|Power Consumption|5|   |
