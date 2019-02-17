@@ -20,7 +20,7 @@
 |**Total**||**0**|**-10**|**11**|**-1**|
 
 # Justification
-## Design Idea 1:
+### Design Idea 1:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
 |Cleanliness|9|  |
@@ -29,7 +29,7 @@
 |Storage Capacity|8|   |
 |Power Consumption|5|   |
 
-## Design Idea 2:
+### Design Idea 2:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
 |Cleanliness|9|  |
@@ -38,7 +38,7 @@
 |Storage Capacity|8|   |
 |Power Consumption|5|   |
 
-## Design Idea 3:
+### Design Idea 3:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
 |Cleanliness|9|  |
@@ -47,7 +47,7 @@
 |Storage Capacity|8|   |
 |Power Consumption|5|   |
 
-## Design Idea 4:
+### Design Idea 4:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
 |Cleanliness|9|  |
@@ -56,20 +56,24 @@
 |Storage Capacity|8|   |
 |Power Consumption|5|   |
 
-Design Selected (The best design):
+## Design Selected (The best design):
 
 ## Clustering of sub-function and functions :
 
 ![capture 2](https://user-images.githubusercontent.com/44291539/52916883-c8057080-330a-11e9-993d-215f30bc681b.PNG)
 
 ## Identified list of subsystems:
+
 |Sl. No  |  Sub Systems name|
 |----|----|
-|1|   |
-|2|   |
-|3|   |
+|1|  Controlling section|
+|2|  Picking assembly |
+|3|   Transferring part|
 
-### 1.Sub System 1
+
+
+ 1. ****_Sub System 1_****
+
 |   |  Sub System 2 | Sub System 3 | Sub System 4|
 |---| ----  | ----  | ---   |
 |Energy interaction|  |  |   |
@@ -77,9 +81,11 @@ Design Selected (The best design):
 |Material interaction| |  |  |
 |Spatial interaction|  |  |  |
 
-Explanation:
+**Explanation:**
 
-### 2.Sub system 2
+
+ 2.****_Sub system 2_****
+
 |   |  Sub System 1 | Sub System 3 | Sub System 4|
 |---| ----  | ----  | ---   |
 |Energy interaction|  |  |   |
@@ -87,9 +93,11 @@ Explanation:
 |Material interaction| |  |  |
 |Spatial interaction|  |  |  |
 
-Explanation:
+**Explanation:**
 
-### 3.Sub System 3
+
+
+3.****_Sub System 3_****
 
 |   |  Sub System 1 | Sub System 2 | Sub System 4|
 |---| ----  | ----  | ---   |
@@ -98,7 +106,7 @@ Explanation:
 |Material interaction| |  |  |
 |Spatial interaction|  |  |  |
 
-Explanation:
+**Explanation:**
 
 
 
