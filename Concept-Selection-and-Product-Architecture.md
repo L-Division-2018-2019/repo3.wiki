@@ -57,11 +57,11 @@
 ### Design Idea 4:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
-|Cleanliness|9| - |
-|Portability|7| - |
-|Use of Standard Parts|6| - |
-|Storage Capacity|8|  - |
-|Power Consumption|5| -  |
+|Cleanliness|0| Datum |
+|Portability|0| Datum  |
+|Use of Standard Parts|0| Datum  |
+|Storage Capacity|0|  Datum  |
+|Power Consumption|0| Datum  |
 ***
 ## Design Selected (The best design):
 _**As Design Idea 2 has got more score ,so we have considered it as our design prototype to continue our project.**_
