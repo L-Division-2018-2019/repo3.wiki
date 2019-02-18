@@ -11,16 +11,16 @@
 
 
 ## PUGH Chart
-|Objectives|Weightage|Design Idea 1(samp)|Design Idea 2(saum)|Design Idea 3(Raksh)|Design Idea 4(roh)|
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----|-----|-----|-----|-----|-------|
-|Cleanliness|9|Datum|-|+|-|
-|Portability|7|Datum|0|-|0|
-|Use of Standard Parts|6|Datum|-|+|0|
-|Storage Capacity|8|Datum|0|+|+|
-|Power Consumption|5|Datum|+|-|0|
-|+ Score|--|0|5|23|8|
-|- Score|---|0|15|12|9|
-|**Total**||**0**|**-10**|**11**|**-1**|
+|Cleanliness|9|-|+|-|Datum|
+|Portability|7|0|+|0|Datum|
+|Use of Standard Parts|6||-|+|0|Datum|
+|Storage Capacity|8|0|0|+|Datum|
+|Power Consumption|5|+|-|0|Datum|
+|+ Score|--|0|5|21|8|0|
+|- Score|---|0|15|5|9|0|
+|**Total**||**-11**|**16**|**-1**|**0**|
  *** 
 
 # Justification
@@ -64,7 +64,7 @@
 |Power Consumption|5|   |
 ***
 ## Design Selected (The best design):
-
+_**As Design Idea 2 has got more score ,so we have considered it as our design prototype to continue our project.**_
 ***
 ## Clustering of sub-function and functions :
 
