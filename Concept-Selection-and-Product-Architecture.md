@@ -52,16 +52,16 @@
 |Portability|7| In both cases bin is not placed out of the robot. |
 |Use of Standard Parts|6| Area covered by standard parts is same in both cases. |
 |Storage Capacity|8| It has same bin storage capacity when compared to datum.  |
-|Power Consumption|5|   |
+|Power Consumption|5| As same number of standard parts are used power consumption is same.  |
 ***
 ### Design Idea 4:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
-|Cleanliness|9|  |
-|Portability|7|  |
-|Use of Standard Parts|6|  |
-|Storage Capacity|8|   |
-|Power Consumption|5|   |
+|Cleanliness|9| - |
+|Portability|7| - |
+|Use of Standard Parts|6| - |
+|Storage Capacity|8|  - |
+|Power Consumption|5| -  |
 ***
 ## Design Selected (The best design):
 _**As Design Idea 2 has got more score ,so we have considered it as our design prototype to continue our project.**_
