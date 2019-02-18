@@ -91,7 +91,8 @@ _**As Design Idea 2 has got more score ,so we have considered it as our design p
 |Material interaction|0 | 0 | 0 |
 |Spatial interaction|  0|  0|  0|
 
-**Explanation:** As electrical energy is supplied to moving blades(used to move garbage towards conveyor belt)
+**Explanation:** Electricity flows from subsystem 1 to subsystem 2.
+                 Data that is empty or full is transferred from subsystem 1 to subsystem 4.
 *** 
 
  2.****_Sub system 2_****
@@ -103,7 +104,9 @@ _**As Design Idea 2 has got more score ,so we have considered it as our design p
 |Material interaction|0 |  1| 1 |
 |Spatial interaction|  0| 1 | 0 |
 
-**Explanation:**
+**Explanation:**  Electricity flows from subsystem 2 to subsystem 3.
+                 Data that is empty or full is transferred from subsystem 2 to subsystem 3 and waste is transferred from    
+                 collecting unit to relocating unit via conveyor belt.
 ***
 
 
@@ -116,7 +119,9 @@ _**As Design Idea 2 has got more score ,so we have considered it as our design p
 |Material interaction| 0|  1| 1 |
 |Spatial interaction|  0| 1 | 0 |
 
-**Explanation:**
+**Explanation:** Electricity flows from subsystem 2 to subsystem 3.
+                 Data that is empty or full is transferred from subsystem 2 to subsystem 3 and waste is transferred from    
+                 collecting unit to relocating unit via conveyor belt.
 ***
 4.****_Sub System 4_****
 
@@ -127,7 +132,8 @@ _**As Design Idea 2 has got more score ,so we have considered it as our design p
 |Material interaction|0 | 1 | 1 |
 |Spatial interaction|  0| 0 | 0 |
 
-**Explanation:**
+**Explanation:** Data that is empty or full is transferred and waste is transferred.
+
 
 
 
