@@ -14,20 +14,20 @@
 |Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |----|-----|-----|-----|-----|-------|
 |Cleanliness|9|-|+|-|Datum|
-|Portability|7|0|+|0|Datum|
-|Use of Standard Parts|6||-|+|0|Datum|
+|Portability|7|+|+|0|Datum|
+|Use of Standard Parts|6|-|+|0|Datum|
 |Storage Capacity|8|0|0|+|Datum|
 |Power Consumption|5|+|-|0|Datum|
-|+ Score|--|0|5|21|8|0|
+|+ Score|--|0|12|21|8|0|
 |- Score|---|0|15|5|9|0|
-|**Total**||**-11**|**16**|**-1**|**0**|
+|**Total**||**-4**|**16**|**-1**|**0**|
  *** 
 
 # Justification
 ### Design Idea 1:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
-|Cleanliness|9|  |
+|Cleanliness|9| The speed of the robot is less than that of the datum due to which it covers lesser area due to which less amount of garbage |
 |Portability|7|  |
 |Use of Standard Parts|6|  |
 |Storage Capacity|8|   |
@@ -75,9 +75,10 @@ _**As Design Idea 2 has got more score ,so we have considered it as our design p
 
 |Sl. No  |  Sub Systems name|
 |----|----|
-|1|  Controlling section|
-|2|  Picking assembly |
-|3|   Transferring part|
+|1| Locomotion|
+|2|  collecting |
+|3|   Transferring |
+|4|Forewarning|
 
 *** 
 
@@ -85,22 +86,22 @@ _**As Design Idea 2 has got more score ,so we have considered it as our design p
 
 |  ** |  Sub System 2 | Sub System 3 | Sub System 4|
 |---| ----  | ----  | ---   |
-|Energy interaction|  |  |   |
-|Data interaction |  |  |  |
-|Material interaction| |  |  |
-|Spatial interaction|  |  |  |
+|Energy interaction| 1 | 0 | 0  |
+|Data interaction | 0 |  0|  1|
+|Material interaction|0 | 0 | 0 |
+|Spatial interaction|  0|  0|  0|
 
-**Explanation:** 
+**Explanation:** As electrical energy is supplied to moving blades(used to move garbage towards conveyor belt)
 *** 
 
  2.****_Sub system 2_****
 
 | ** |  Sub System 1 | Sub System 3 | Sub System 4|
 |---| ----  | ----  | ---   |
-|Energy interaction|  |  |   |
-|Data interaction |  |  |  |
-|Material interaction| |  |  |
-|Spatial interaction|  |  |  |
+|Energy interaction| 1 |  1|  0 |
+|Data interaction |  0| 0 | 1 |
+|Material interaction|0 |  1| 1 |
+|Spatial interaction|  0| 1 | 0 |
 
 **Explanation:**
 ***
@@ -110,10 +111,21 @@ _**As Design Idea 2 has got more score ,so we have considered it as our design p
 
 | **  |  Sub System 1 | Sub System 2 | Sub System 4|
 |---| ----  | ----  | ---   |
-|Energy interaction|  |  |   |
-|Data interaction |  |  |  |
-|Material interaction| |  |  |
-|Spatial interaction|  |  |  |
+|Energy interaction|0  |1  |0   |
+|Data interaction | 0 | 0 |1  |
+|Material interaction| 0|  1| 1 |
+|Spatial interaction|  0| 1 | 0 |
+
+**Explanation:**
+***
+4.****_Sub System 4_****
+
+| **  |  Sub System 1 | Sub System 2 | Sub System 3|
+|---| ----  | ----  | ---   |
+|Energy interaction|0  | 0 | 0  |
+|Data interaction | 1 | 1 | 1 |
+|Material interaction|0 | 1 | 1 |
+|Spatial interaction|  0| 0 | 0 |
 
 **Explanation:**
 
