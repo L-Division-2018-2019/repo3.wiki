@@ -18,9 +18,9 @@
 |Use of Standard Parts|6|-|+|0|Datum|
 |Storage Capacity|8|0|0|0|Datum|
 |Power Consumption|5|+|-|0|Datum|
-|+ Score|--|0|12|21|8|0|
-|- Score|---|0|15|5|9|9|
-|**Total**||**-4**|**16**|**-9**|**0**|
+|+ Score|--|12|22|0|0|0|
+|- Score|---|15|5|9|0|0|
+|**Total**||**-3**|**17**|**-9**|**0**|
  *** 
 
 # Justification
