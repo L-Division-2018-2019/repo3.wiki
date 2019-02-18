@@ -16,11 +16,11 @@
 |Cleanliness|9|-|+|-|Datum|
 |Portability|7|+|+|0|Datum|
 |Use of Standard Parts|6|-|+|0|Datum|
-|Storage Capacity|8|0|0|+|Datum|
+|Storage Capacity|8|0|0|0|Datum|
 |Power Consumption|5|+|-|0|Datum|
 |+ Score|--|0|12|21|8|0|
-|- Score|---|0|15|5|9|0|
-|**Total**||**-4**|**16**|**-1**|**0**|
+|- Score|---|0|15|5|9|9|
+|**Total**||**-4**|**16**|**-9**|**0**|
  *** 
 
 # Justification
@@ -51,7 +51,7 @@
 |Cleanliness|9| As dozer is used, cleaning mechanism is slower compared to datum. |
 |Portability|7| In both cases bin is not placed out of the robot. |
 |Use of Standard Parts|6| Area covered by standard parts is same in both cases. |
-|Storage Capacity|8|  Because |
+|Storage Capacity|8| It has same bin storage capacity when compared to datum.  |
 |Power Consumption|5|   |
 ***
 ### Design Idea 4:
