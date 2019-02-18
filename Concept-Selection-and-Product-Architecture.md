@@ -50,8 +50,8 @@
 |  ----   |   -----   |  ---   |
 |Cleanliness|9| As dozer is used, cleaning mechanism is slower compared to datum. |
 |Portability|7| In both cases bin is not placed out of the robot. |
-|Use of Standard Parts|6|  |
-|Storage Capacity|8|   |
+|Use of Standard Parts|6| Area covered by standard parts is same in both cases. |
+|Storage Capacity|8|  Because |
 |Power Consumption|5|   |
 ***
 ### Design Idea 4:
