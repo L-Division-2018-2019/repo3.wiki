@@ -27,29 +27,29 @@
 ### Design Idea 1:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
-|Cleanliness|9| The speed of the robot is less than that of the datum due to which it covers lesser area due to which less amount of garbage |
-|Portability|7|  |
-|Use of Standard Parts|6|  |
-|Storage Capacity|8|   |
-|Power Consumption|5|   |
+|Cleanliness|9|  Datum collects more garbage compared to the conveyor belt of this design. |
+|Portability|7|  As placement of the bin is on top of the robot hence minimizing the space occupied when compared to datum.|
+|Use of Standard Parts|6|  It has only conveyor belt, so less use of standard parts compared to datum. |
+|Storage Capacity|8| As compared to datum it has same bin storage capacity.  |
+|Power Consumption|5|   As datum has more parts power consumption is more in datum. |
 
 ***
  
 ### Design Idea 2:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
-|Cleanliness|9|  |
-|Portability|7|  |
-|Use of Standard Parts|6|  |
-|Storage Capacity|8|   |
-|Power Consumption|5|   |
+|Cleanliness|9| As Rotatory blades generate water current large amount of garbage comes towards the conveyor belt.  |
+|Portability|7|  As bin is placed on top of the robot it minimizes the size of the robot.|
+|Use of Standard Parts|6| Use of conveyor belt and 2 rotating blades to generate water current which drives in the garbage. |
+|Storage Capacity|8| It has same bin storage capacity when compared to datum. |
+|Power Consumption|5|   As more parts are used power consumption is more. |
 ***
 
 ### Design Idea 3:
 |  Objective  | Score given | Justification|
 |  ----   |   -----   |  ---   |
-|Cleanliness|9|  |
-|Portability|7|  |
+|Cleanliness|9| As dozer is used, cleaning mechanism is slower compared to datum. |
+|Portability|7| In both cases bin is not placed out of the robot. |
 |Use of Standard Parts|6|  |
 |Storage Capacity|8|   |
 |Power Consumption|5|   |
