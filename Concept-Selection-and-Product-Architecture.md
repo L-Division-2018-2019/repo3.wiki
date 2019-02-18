@@ -134,6 +134,10 @@ _**As Design Idea 2 has got more score ,so we have considered it as our design p
 
 **Explanation:** Data that is empty or full is transferred and waste is transferred.
 
+***
+![tempsnip](https://user-images.githubusercontent.com/44291539/52935693-215bb700-3380-11e9-9290-9055fba79327.png)
+
+
 
 
 
