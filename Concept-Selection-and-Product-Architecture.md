@@ -65,6 +65,9 @@
 ***
 ## Design Selected (The best design):
 _**As Design Idea 2 has got more score ,so we have considered it as our design prototype to continue our project.**_
+
+![img_20190218_132317](https://user-images.githubusercontent.com/44291539/52944983-b9fd3180-3396-11e9-937b-1c827595428d.jpg)
+
 ***
 ## Clustering of sub-function and functions :
 
