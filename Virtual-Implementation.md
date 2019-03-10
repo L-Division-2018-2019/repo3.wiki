@@ -11,8 +11,11 @@
 |8|Propellers| 
 
 ## Electronic Circuit Diagrams
-
-![indication ir sensor](https://user-images.githubusercontent.com/46984704/54082316-795f5b00-4339-11e9-80a2-877de6ddbb6c.jpg)
-![transfer dc](https://user-images.githubusercontent.com/46984704/54082330-e246d300-4339-11e9-9849-b4db997d1358.jpg)
+### Movement
 ![dcmotor propellor](https://user-images.githubusercontent.com/46984704/54082331-e2df6980-4339-11e9-9bfe-fc2e11420976.png)
+### Collecting
 ![servo](https://user-images.githubusercontent.com/46984704/54082332-e2df6980-4339-11e9-882c-598671d7a01a.jpg)
+### Transferring
+![transfer dc](https://user-images.githubusercontent.com/46984704/54082330-e246d300-4339-11e9-9849-b4db997d1358.jpg)
+### Indication
+![indication ir sensor](https://user-images.githubusercontent.com/46984704/54082316-795f5b00-4339-11e9-80a2-877de6ddbb6c.jpg)
