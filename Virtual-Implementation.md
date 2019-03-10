@@ -1,4 +1,4 @@
-# Bill Of Materials
+## Bill Of Materials
 |Sl. No.|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
 |--------|---------|---------|--------|---------|---------|
 |1|Bin|Tin Sheet|Anti-corrosive, High strength (25X15X15)cm|1|
@@ -9,3 +9,5 @@
 |6|Housing of micro controller|Acrylic sheet|(20X10X10)cm|1|Laser cutting|
 |7|DC motor|
 |8|Propellers| 
+
+## Electronic Circuit Diagrams
