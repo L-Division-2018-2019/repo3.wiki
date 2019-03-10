@@ -11,3 +11,4 @@
 |8|Propellers| 
 
 ## Electronic Circuit Diagrams
+![yuio](![indication ir sensor](https://user-images.githubusercontent.com/46984704/54082316-795f5b00-4339-11e9-80a2-877de6ddbb6c.jpg))
