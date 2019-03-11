@@ -1,14 +1,15 @@
 ## Bill Of Materials
 |Sl. No.|Part Name|Material with which the part is made up of|Description about part|Quantity required|Fabrication Process if needed|
 |--------|---------|---------|--------|---------|---------|
-|1|Bin|Tin Sheet|Anti-corrosive, High strength (25X15X15)cm|1|
+|1|Bin|Tin Sheet|Non-corrosive, High strength (25X15X15)cm|1|
 |2|IR sensor|-|3V DC,20 mA|2|-|
 |3|Conveyor Belt|Carbon steel|60 cm long and 15 cm width with high strength and rough surface.|1|Stitching|
 |4|Micro servo motor|-|5 gm-cm, 360 deg|2|-|
 |5|Micro controller|Arduino mega|AT2560|1|-|
 |6|Housing of micro controller|Acrylic sheet|(20X10X10)cm|1|Laser cutting|
-|7|DC motor|
-|8|Propellers| 
+|7|DC motor|-|10 rpm(For Conveyor belt),100 rpm(For Propellers)|3|-|
+|8|Propellers|Tin Sheet|High strength, Non-corrosive|2|-| 
+|9|Rotating Blades|Tin|High strength, Non-corrosive|2|-|
 
 ## Electronic Circuit Diagrams
 ### Movement
