@@ -10,6 +10,7 @@
 |7|DC motor|-|10 rpm(For Conveyor belt),100 rpm(For Propellers)|3|-|
 |8|Propellers|Tin Sheet|High strength, Non-corrosive|2|-| 
 |9|Rotating Blades|Tin|High strength, Non-corrosive|2|-|
+|10|Base Material |PVC pipes|46 cm in length and having diameter of 1.25 cm|2|-|
 
 ## Electronic Circuit Diagrams
 ### Movement
