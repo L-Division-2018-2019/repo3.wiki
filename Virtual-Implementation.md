@@ -17,7 +17,7 @@
 ### Collecting
 ![collectin](https://user-images.githubusercontent.com/46984704/54513290-f794b080-497c-11e9-979c-3a202e0f217a.JPG)
 ### Transferring
-![transfer dc](https://user-images.githubusercontent.com/46984704/54082330-e246d300-4339-11e9-9849-b4db997d1358.jpg)
+![transfer](https://user-images.githubusercontent.com/46984704/54516862-29f6db80-4986-11e9-9c89-7b757251e2dd.JPG)
 ### Indication
 ![indication ir sensor](https://user-images.githubusercontent.com/46984704/54082316-795f5b00-4339-11e9-80a2-877de6ddbb6c.jpg)
 
