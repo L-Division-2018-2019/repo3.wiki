@@ -6,9 +6,9 @@
 |3|Conveyor Belt|Carbon steel|60 cm long and 15 cm width with high strength and rough surface.|1|Stitching|
 |4|Micro controller|Arduino mega|AT2560|1|-|
 |5|Housing of micro controller|Acrylic sheet|(20X10X10)cm|1|Laser cutting|
-|6|DC motor|-|15 rpm(For Conveyor belt),60 rpm(For Propellers),30 rpm (for impeller)|5|-|
+|6|DC motor|-|15 rpm(For Conveyor belt),60 rpm(For Propellers),30 rpm (for impellers)|5|-|
 |7|Propellers|Tin Sheet|High strength, Non-corrosive|2|-| 
-|8|Rotating Blades|Tin|High strength, Non-corrosive|2|-|
+|8|Impellers|Tin|High strength, Non-corrosive|2|-|
 |9|Base Material |PVC pipes|46 cm in length and having diameter of 1.25 cm|2|-|
 
 ## Electronic Circuit Diagrams
