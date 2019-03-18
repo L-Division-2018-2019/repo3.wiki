@@ -24,3 +24,7 @@
 
 ## CIRCUIT
 ![circuit](https://user-images.githubusercontent.com/46984704/54513759-573f8b80-497e-11e9-811a-4766b898c477.JPG)
+
+### Flow  Chart
+![full flowchart](https://user-images.githubusercontent.com/46890618/54515791-26158a00-4983-11e9-935f-6c8d6bf70f2b.jpg)
+
