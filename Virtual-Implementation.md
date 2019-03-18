@@ -23,4 +23,4 @@
 ![indication ir sensor](https://user-images.githubusercontent.com/46984704/54082316-795f5b00-4339-11e9-80a2-877de6ddbb6c.jpg)
 
 ## CIRCUIT
-![circuit full](https://user-images.githubusercontent.com/46984704/54326812-c55a1a80-462d-11e9-96ad-010e1a40253a.JPG)
+![circuit](https://user-images.githubusercontent.com/46984704/54513759-573f8b80-497e-11e9-811a-4766b898c477.JPG)
