@@ -30,9 +30,6 @@
 ### Collecting
 ![PICIKING](https://user-images.githubusercontent.com/46984704/54516118-02067880-4984-11e9-957f-043b67819a67.jpg)
 
-### Flow  Chart
-![full flowchart](https://user-images.githubusercontent.com/46890618/54515791-26158a00-4983-11e9-935f-6c8d6bf70f2b.jpg)
-
 ### Transferring
 
 ![Untitled Diagram](https://user-images.githubusercontent.com/46890826/54516033-cd92bc80-4983-11e9-8682-8c01916f157e.jpg)
@@ -40,5 +37,9 @@
 ### Indication
 
 ![Screenshot_2019-03-13-22-02-23-649_com android browser](https://user-images.githubusercontent.com/44291539/54516292-76d9b280-4984-11e9-85fa-ba6236a39c1e.png)
+
+### Flow  Chart
+![full flowchart](https://user-images.githubusercontent.com/46890618/54515791-26158a00-4983-11e9-935f-6c8d6bf70f2b.jpg)
+
 
 
