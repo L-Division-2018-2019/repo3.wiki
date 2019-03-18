@@ -16,7 +16,7 @@
 ### Movement
 ![dcmotor propellor](https://user-images.githubusercontent.com/46984704/54082331-e2df6980-4339-11e9-9bfe-fc2e11420976.png)
 ### Collecting
-![servo](https://user-images.githubusercontent.com/46984704/54082332-e2df6980-4339-11e9-882c-598671d7a01a.jpg)
+![collectin](https://user-images.githubusercontent.com/46984704/54513290-f794b080-497c-11e9-979c-3a202e0f217a.JPG)
 ### Transferring
 ![transfer dc](https://user-images.githubusercontent.com/46984704/54082330-e246d300-4339-11e9-9849-b4db997d1358.jpg)
 ### Indication
