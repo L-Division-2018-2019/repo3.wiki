@@ -26,8 +26,10 @@
 ![circuit](https://user-images.githubusercontent.com/46984704/54513759-573f8b80-497e-11e9-811a-4766b898c477.JPG)
 
 ## FLOW CHART
-###Movement
+### Movement
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/46890618/54515953-97553d00-4983-11e9-86b6-d7564545693d.jpg)
+### Collecting
+![PICIKING](https://user-images.githubusercontent.com/46984704/54516118-02067880-4984-11e9-957f-043b67819a67.jpg)
 
 ### Flow  Chart
 ![full flowchart](https://user-images.githubusercontent.com/46890618/54515791-26158a00-4983-11e9-935f-6c8d6bf70f2b.jpg)
