@@ -34,3 +34,6 @@
 ### Flow  Chart
 ![full flowchart](https://user-images.githubusercontent.com/46890618/54515791-26158a00-4983-11e9-935f-6c8d6bf70f2b.jpg)
 
+###Transferring
+![Untitled Diagram](https://user-images.githubusercontent.com/46890826/54516033-cd92bc80-4983-11e9-8682-8c01916f157e.jpg)
+
