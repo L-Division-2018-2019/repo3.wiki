@@ -9,5 +9,13 @@ Things Required:
 
 Process:-
 
-Drill a see through hole in nylon pipe of diameter same of aluminium rod. Push the rod inside the hole.
+Drill a see-through hole in nylon pipe of diameter same of aluminium rod. Push the rod inside the hole.
+### Conveyor frame
+    Things required:
+1) Foam sheet of 4 mm thickness and 40  cm length  and 20 cm width.
+
+Process:-
+  The frame of the conveyor belt is made by fixing the pulleys on either side ,the pulleys are encircled by an endless belt.
+ 
+
 
