@@ -9,4 +9,5 @@ Things Required:
 
 Process:-
 
-Drill a see through hole in nylon pipe of diameter same of aluminium rod. Push the rod inside the hole 
+Drill a see through hole in nylon pipe of diameter same of aluminium rod. Push the rod inside the hole.
+
