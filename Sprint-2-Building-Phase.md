@@ -14,8 +14,12 @@ Drill a see-through hole in nylon pipe of diameter same of aluminium rod. Push t
     Things required:
 1) Foam sheet of 4 mm thickness and 40  cm length  and 20 cm width.
 
-Process:-
+### System integration
+
   The frame of the conveyor belt is made by fixing the pulleys on either side ,the pulleys are encircled by an endless belt.
- 
+ ### System interaction
+
+ Electricity flows from subsystem 2 to subsystem 3. Data that is empty or full is transferred from subsystem 2 to subsystem 3 and waste is transferred from
+collecting unit to relocating unit via conveyor belt.
 
 
