@@ -3,7 +3,6 @@
 
 **Fig:1      COLLECTING**
 ***
-![Untitled Diagram (1)](https://user-images.githubusercontent.com/46890618/54515953-97553d00-4983-11e9-86b6-d7564545693d.jpg)
 
 ![Screenshot (218)](https://user-images.githubusercontent.com/44291539/56728286-105c6700-6770-11e9-96d8-8c195b0a8a8d.png)
 
