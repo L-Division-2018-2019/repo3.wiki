@@ -36,3 +36,8 @@
 
 **Fig:3 **
 ***
+## Movement
+![IMG_20190429_101120](https://user-images.githubusercontent.com/44291539/56877030-e1443f00-6a68-11e9-8eed-1db3d5c8e47f.jpg)
+
+**Fig:4**
+
