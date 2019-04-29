@@ -27,9 +27,6 @@ else if(state == 1)//IR DETECTS
     Serial.println("Obstacle Present");
 
     digitalWrite(IR_DETECT, HIGH);
-
-    digitalWrite(IR_PIN, HIGH);
-
    
 
   }
@@ -42,15 +39,12 @@ else if(state == 1)//IR DETECTS
 
     digitalWrite(IR_DETECT, LOW);
 
-    digitalWrite(IR_PIN, LOW);
-
   }
 
-  int IR1=digitalRead(IR_PIN);
 
   int IR2=digitalRead(IR_DETECT);
 
-   if(IR2 == LOW && IR1 == LOW)
+   if(IR2 == LOW )
 
 {
 
