@@ -22,4 +22,28 @@ Drill a see-through hole in nylon pipe of diameter same of aluminium rod. Push t
  Electricity flows from subsystem 2 to subsystem 3. Data that is empty or full is transferred from subsystem 2 to subsystem 3 and waste is transferred from
 collecting unit to relocating unit via conveyor belt.
 
+### Programs
+ else if(ch == '7')//CONVEYOR START
+
+  {
+
+    Serial.println("Moving Conveyor");
+
+    digitalWrite(DC_MOTOR_CONVEYOR_PIN_1,HIGH);
+
+    /*digitalWrite(DC_MOTOR_CONVEYOR_PIN_2,LOW);*/
+
+  }
+
+  else if(ch == '8')//CONVEYOR STOP
+
+  {
+
+    Serial.println("Conveyor Stop");
+
+    digitalWrite(DC_MOTOR_CONVEYOR_PIN_1,LOW);
+
+   /* digitalWrite(DC_MOTOR_CONVEYOR_PIN_2,LOW);*/
+
+  }
 
