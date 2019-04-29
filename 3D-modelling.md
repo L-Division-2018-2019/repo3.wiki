@@ -40,6 +40,14 @@
 ![IMG_20190429_101120](https://user-images.githubusercontent.com/44291539/56877030-e1443f00-6a68-11e9-8eed-1db3d5c8e47f.jpg)
 ![dcmotor propellor](https://user-images.githubusercontent.com/46984704/54082331-e2df6980-4339-11e9-9bfe-fc2e11420976.png)
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/46890618/54515953-97553d00-4983-11e9-86b6-d7564545693d.jpg)
+### Bill of materials
+|  Sl. No.  |  Name of the Consumable  |   Specification and Quantity  |
+|------|----------|---------|
+|1|PVC pipe|10cm length, 50mm thickness,1|
+|2|Aluminium Blades|10cm length, 3cm width|
+|3|Nuts and Bolts|3mm diameter,30mm lenth,8|
+|4|Foam Board|20mm thickness, 50mm diameter,2|
+|5|Foam sheet|16mm thickness ,20 cm length, 5 cm width,1|
 
 **Fig:4**
 
