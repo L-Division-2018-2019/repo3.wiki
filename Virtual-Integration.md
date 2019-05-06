@@ -3,7 +3,7 @@
 
 **_Fig:1:Prototype_**
 
-![Screenshot (228)](https://user-images.githubusercontent.com/44291539/57210351-fc2f2a00-6ff9-11e9-81e2-a476f3968f2c.png)
+![Untitled](https://user-images.githubusercontent.com/44291539/57212019-018f7300-7000-11e9-8972-711a677c7111.png)
 
 **_Fig:2:Circiut_**
 
