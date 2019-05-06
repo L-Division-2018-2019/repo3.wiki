@@ -6,7 +6,8 @@
 **Fig:1**
 
 ![indication ir sensor](https://user-images.githubusercontent.com/46984704/54082316-795f5b00-4339-11e9-80a2-877de6ddbb6c.jpg)
-![Screenshot_2019-03-13-22-02-23-649_com android browser](https://user-images.githubusercontent.com/44291539/54516292-76d9b280-4984-11e9-85fa-ba6236a39c1e.png)
+![Screenshot (224)](https://user-images.githubusercontent.com/44291539/57209193-1b778880-6ff5-11e9-906d-e4a21bb01146.png)
+
 
 ***
 
