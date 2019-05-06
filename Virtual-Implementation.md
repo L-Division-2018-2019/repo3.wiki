@@ -6,7 +6,11 @@
 **Fig:1**
 
 ![indication ir sensor](https://user-images.githubusercontent.com/46984704/54082316-795f5b00-4339-11e9-80a2-877de6ddbb6c.jpg)
+
+**Fig:1.1:  circuit**
+
 ![Screenshot (224)](https://user-images.githubusercontent.com/44291539/57209193-1b778880-6ff5-11e9-906d-e4a21bb01146.png)
+**_Fig:1.2:  flow chart_**
 
 
 ***
@@ -44,9 +48,10 @@
 ## Movement
 ![IMG_20190429_101120](https://user-images.githubusercontent.com/44291539/56877030-e1443f00-6a68-11e9-8eed-1db3d5c8e47f.jpg)
 
-**Fig:4**
+   **Fig:4**
 
-![dcmotor propellor](https://user-images.githubusercontent.com/46984704/54082331-e2df6980-4339-11e9-9bfe-fc2e11420976.png)
+![Screenshot (225)](https://user-images.githubusercontent.com/44291539/57209692-14ea1080-6ff7-11e9-99f9-b94d5ee48228.png)
+
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/46890618/54515953-97553d00-4983-11e9-86b6-d7564545693d.jpg)
 ### Bill of materials
 |  Sl. No.  |  Name of the Consumable  |   Specification and Quantity  |
