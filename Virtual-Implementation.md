@@ -10,6 +10,7 @@
 **Fig:1.1:  circuit**
 
 ![Screenshot (224)](https://user-images.githubusercontent.com/44291539/57209193-1b778880-6ff5-11e9-906d-e4a21bb01146.png)
+
 **_Fig:1.2:  flow chart_**
 
 
@@ -29,7 +30,12 @@
  **Fig:2**
 
 ![transfer](https://user-images.githubusercontent.com/46984704/54516862-29f6db80-4986-11e9-9c89-7b757251e2dd.JPG)
+
+**_Fig:2.1:circuit_**
+
 ![Untitled Diagram](https://user-images.githubusercontent.com/46890826/54516033-cd92bc80-4983-11e9-8682-8c01916f157e.jpg)
+
+**_Fig:2.2: flow chart_**
 
   ****
 ***
@@ -50,9 +56,13 @@
 
    **Fig:4**
 
-![Screenshot (225)](https://user-images.githubusercontent.com/44291539/57209692-14ea1080-6ff7-11e9-99f9-b94d5ee48228.png)
+![Screenshot (226)](https://user-images.githubusercontent.com/44291539/57209898-123beb00-6ff8-11e9-93e3-32f05053cc53.png)
+
+**_Fig:3.1:circuit_**
 
 ![Untitled Diagram (1)](https://user-images.githubusercontent.com/46890618/54515953-97553d00-4983-11e9-86b6-d7564545693d.jpg)
+
+**_Fig:3.2:flow chart_**
 ### Bill of materials
 |  Sl. No.  |  Name of the Consumable  |   Specification and Quantity  |
 |------|----------|---------|
